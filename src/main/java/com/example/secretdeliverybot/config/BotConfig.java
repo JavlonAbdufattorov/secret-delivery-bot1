@@ -1,6 +1,6 @@
-package com.example.secret_delivery_bot.config;
+package com.example.secretdeliverybot.config;
 
-import com.example.secret_delivery_bot.bot.SecretDeliveryBot;
+import com.example.secretdeliverybot.bot.SecretDeliveryBot;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 import org.telegram.telegrambots.meta.TelegramBotsApi;
@@ -18,6 +18,7 @@ public class BotConfig {
     @Bean
     public TelegramBotsApi telegramBotsApi() throws Exception {
         TelegramBotsApi botsApi = new TelegramBotsApi(DefaultBotSession.class);
+        // регистрируем новый бот
         botsApi.registerBot(secretDeliveryBot);
         return botsApi;
     }

@@ -1,4 +1,4 @@
-package com.example.secret_delivery_bot;
+package com.example.secretdeliverybot;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
