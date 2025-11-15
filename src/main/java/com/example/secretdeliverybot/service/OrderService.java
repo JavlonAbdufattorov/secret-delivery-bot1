@@ -36,6 +36,9 @@ public class OrderService { // Убрали @RequiredArgsConstructor
         });
         return orderOpt;
     }
+    public List<Order> findOrdersBySenderTelegramId(Long senderTelegramId) {
+    return orderRepository.findBySenderTelegramId(senderTelegramId);
+ }
 
     // Обновить статус заказа
     public Optional<Order> updateStatus(String uniqueCode, OrderStatus status) {

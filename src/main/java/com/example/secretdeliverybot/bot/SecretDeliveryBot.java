@@ -9,7 +9,7 @@ import org.telegram.telegrambots.bots.TelegramLongPollingBot;
 import org.telegram.telegrambots.meta.api.objects.Update;
 
 @Component
-public class SecretDeliveryBot extends TelegramLongPollingBot { // Убрали @RequiredArgsConstructor
+public class SecretDeliveryBot extends TelegramLongPollingBot {
 
     @Value("${telegram.bot.username}")
     private String botUsername;
@@ -20,7 +20,6 @@ public class SecretDeliveryBot extends TelegramLongPollingBot { // Убрали 
     @Autowired
     private StartHandler startHandler;
 
-    // Конструктор (можно оставить пустым или добавить нужные зависимости)
     public SecretDeliveryBot() {
         // Пустой конструктор
     }

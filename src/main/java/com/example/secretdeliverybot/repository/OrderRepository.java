@@ -1,12 +1,13 @@
 package com.example.secretdeliverybot.repository;
 
-import com.example.secretdeliverybot.model.Order;
-import com.example.secretdeliverybot.model.enums.OrderStatus;
-import org.springframework.data.jpa.repository.JpaRepository;
-import org.springframework.stereotype.Repository;
-
 import java.util.List;
 import java.util.Optional;
+
+import com.example.secretdeliverybot.model.Order;
+import com.example.secretdeliverybot.model.enums.OrderStatus;
+
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.stereotype.Repository;
 
 @Repository
 public interface OrderRepository extends JpaRepository<Order, Long> {
@@ -19,4 +20,5 @@ public interface OrderRepository extends JpaRepository<Order, Long> {
 
     // Найти все заказы, закрепленные за курьером
     List<Order> findByCourierId(Long courierId);
+    List<Order> findBySenderTelegramId(Long senderTelegramId);
 }
